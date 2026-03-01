@@ -12,7 +12,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// ✅ Root health check
+// Root health check
 app.get("/", (req, res) => {
   res.json({
     status: "OK",
